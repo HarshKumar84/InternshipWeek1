@@ -14,7 +14,7 @@ const Footer = () => {
   return (
     <footer className="blog-footer">
       <div className="footer-content">
-        <p>&copy; {currentYear} React Blog UI. All rights reserved.</p>
+        <p>&copy; Harsh Kumar git</p>
         <p className="footer-credits">
           Made with ❤️ by a React Developer
         </p>
