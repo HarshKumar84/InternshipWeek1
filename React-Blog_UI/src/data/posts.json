@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "The Future of Quantum Computing",
+    "author": "Dr. Sarah Jenkins",
+    "category": "Technology",
+    "description": "An introduction to quantum computing, qubits, and how they will revolutionize cybersecurity, drug discovery, and artificial intelligence in the next decade.",
+    "date": "July 24, 2026"
+  },
+  {
+    "id": 2,
+    "title": "Effective Techniques for Remote Learning",
+    "author": "Prof. David Miller",
+    "category": "Education",
+    "description": "How educators and students can optimize digital classrooms using collaborative platforms, asynchronous lectures, and active recall studies.",
+    "date": "June 15, 2026"
+  },
+  {
+    "id": 3,
+    "title": "Understanding High-Intensity Interval Training (HIIT)",
+    "author": "Coach Alex Martinez",
+    "category": "Health",
+    "description": "A beginner's guide to HIIT, exploring the physiological benefits, structural safety tips, and sample 20-minute routines for cardiovascular health.",
+    "date": "May 28, 2026"
+  },
+  {
+    "id": 4,
+    "title": "The Evolution of Modern Soccer Tactics",
+    "author": "Robert Fletcher",
+    "category": "Sports",
+    "description": "From Catenaccio to Gegenpressing, we analyze how modern head coaches have shifted their formations and press structures in elite European football.",
+    "date": "April 19, 2026"
+  },
+  {
+    "id": 5,
+    "title": "Demystifying Artificial Intelligence & Neural Networks",
+    "author": "Elena Rostova",
+    "category": "Technology",
+    "description": "A simplified walk through deep neural networks, loss functions, and weights, designed to help beginners grasp the building blocks of AI.",
+    "date": "March 11, 2026"
+  },
+  {
+    "id": 6,
+    "title": "Mindfulness and Mental Well-being at Work",
+    "author": "Dr. Jessica Chen",
+    "category": "Health",
+    "description": "Practical mindfulness tips and exercises designed to reduce workplace anxiety, prevent burnout, and boost productivity during high-stress quarters.",
+    "date": "February 04, 2026"
+  },
+  {
+    "id": 7,
+    "title": "The Rise of Esports and Global Tournaments",
+    "author": "Marcus 'Viper' Vance",
+    "category": "Sports",
+    "description": "An investigation into how competitive video gaming grew from local LAN parties to packing global arenas and generating billions in annual sponsorships.",
+    "date": "January 22, 2026"
+  },
+  {
+    "id": 8,
+    "title": "Why Financial Literacy Should Be Taught in Schools",
+    "author": "Elizabeth Vance",
+    "category": "Education",
+    "description": "An analysis of the benefits of early financial education, covering compound interest, tax basics, and budget management for secondary school students.",
+    "date": "January 05, 2026"
+  }
+]
